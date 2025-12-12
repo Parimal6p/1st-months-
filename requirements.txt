@@ -1,0 +1,2 @@
+# Optional: matplotlib for charts
+matplotlib>=3.0
